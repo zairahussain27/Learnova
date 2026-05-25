@@ -113,38 +113,39 @@ learnova/
 │   └── contact/                  # Contact page
 │
 ├── components/
-│   ├── AuthForm.js               # Authentication form
-│   ├── RoleSelection.js          # Role selection UI
-│   ├── FaceRecognizer.js         # Face recognition component
-│   ├── AttendanceValidation.js   # Attendance validation logic
-│   ├── StudentDashboard.js       # Student dashboard component
-│   ├── TeacherDashboardComponent.js
-│   ├── InstituteDashboard.js
-│   ├── AdminDashboard.js
-│   ├── ChatBot.js                # AI chatbot
-│   ├── noticeBoard.js            # Notice board component
-│   ├── Navbar.js                 # Navigation
-│   ├── ProtectedRoute.js         # Route protection
-│   ├── InstallPWA.js             # PWA install prompt
-│   └── profile.js / settings.js # Profile & settings
+│   ├── AuthForm.js                  # Authentication form
+│   ├── RoleSelection.js             # Role selection UI
+│   ├── FaceRecognizer.js            # Face recognition component
+│   ├── AttendanceValidation.js      # Attendance validation logic
+│   ├── StudentDashboard.js          # Student dashboard component
+│   ├── TeacherDashboardComponent.js # Teacher dashboard component
+│   ├── InstituteDashboard.js        # Institute dashboard component
+│   ├── AdminDashboard.js            # Admin dashboard component
+│   ├── ChatBot.js                   # AI chatbot
+│   ├── SmartNoticeBoard.js          # Notice board component
+│   ├── Navbar.js                    # Navigation
+│   ├── ProtectedRoute.js            # Route protection
+│   ├── InstallPWA.js                # PWA install prompt
+│   ├── Profile.js                   # User profile component
+│   └── Settings.js                  # User settings component
 │
 ├── constants/
-│   └── userRoles.js              # Role definitions and config
+│   └── userRoles.js                 # Role definitions and config
 │
 ├── contexts/
-│   └── AuthContext.js            # Global auth state
+│   └── AuthContext.js               # Global auth state
 │
 ├── hooks/
-│   └── useAuth.js                # Authentication hook
+│   └── useAuth.js                   # Authentication hook
 │
 ├── services/
-│   └── authService.js            # Firebase auth service
+│   └── authService.js               # Firebase auth service
 │
 ├── utils/
-│   └── authUtils.js              # Auth utility functions
+│   └── authUtils.js                 # Auth utility functions
 │
 └── lib/
-    └── firebaseConfig.js         # Firebase configuration
+    └── firebaseConfig.js            # Firebase configuration
 ```
 
 ---
